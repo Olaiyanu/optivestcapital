@@ -34,9 +34,6 @@ const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center gap-2">
-            <div className="h-8 w-8 rounded-lg bg-primary flex items-center justify-center">
-              <span className="text-white font-bold text-xl">O</span>
-            </div>
             <span className="text-xl font-bold text-slate-900 dark:text-white">Optivest</span>
           </div>
           
@@ -328,9 +325,6 @@ const Footer: React.FC = () => (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-8">
       <div className="col-span-2 md:col-span-1">
         <div className="flex items-center gap-2 mb-4">
-           <div className="h-8 w-8 rounded-lg bg-primary flex items-center justify-center">
-              <span className="text-white font-bold text-xl">O</span>
-            </div>
           <span className="text-xl font-bold text-white">Optivest</span>
         </div>
         <p className="text-sm text-slate-400">Making finance simple, secure, and smart for everyone.</p>
@@ -362,7 +356,7 @@ const Footer: React.FC = () => (
       </div>
     </div>
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-slate-800 text-center text-sm">
-      &copy; {new Date().getFullYear()} Optivest Capital. All rights reserved.
+      &copy; 2025 Optivest Capital. All rights reserved.
     </div>
   </footer>
 );
