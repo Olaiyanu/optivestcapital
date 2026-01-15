@@ -1,20 +1,40 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Optivest Capital - SaaS Landing Page & Admin Panel
 
-# Run and deploy your AI Studio app
+A fully responsive **SaaS Landing Page and Admin Panel** for Optivest Capital, built with **React, TypeScript, TailwindCSS, and Framer Motion**. The project demonstrates modern frontend development with reusable components, polished animations, and a professional finance company UI.
 
-This contains everything you need to run your app locally.
+## 🔹 Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/11JpBNHHEbDwST9x8eHBM9q4DfPI8QBA2
+### Landing Page
+- Hero section with headline, subtext, CTA buttons, and illustration  
+- Pricing section with three plans and hover effects  
+- Testimonials section with avatars, quotes, and fade-in animations  
+- FAQ section with accordion-style questions  
+- Final CTA section and footer with company/product info  
 
-## Run Locally
+### Admin Panel
+- Dashboard with total users, active sessions, sales, and charts  
+- Manage Users page with search, pagination, edit/delete actions  
+- Settings page with profile management and theme toggle  
+- Activity Logs page with smooth scroll and fade-in effects  
 
-**Prerequisites:**  Node.js
+### General
+- Light/Dark mode toggle  
+- Responsive layout (mobile, tablet, desktop)  
+- Reusable components: Button, Card, SectionHeader, PricingCard, TestimonialCard, Accordion, DashboardWidget, Sidebar, Header, ThemeToggle, AnimatedContainer  
+- Modern SaaS color palette and global styles  
+- Routing setup with React Router  
+- Dummy data included for demonstration
 
+## 💻 Tech Stack
+- **Frontend:** React, TypeScript  
+- **Styling:** TailwindCSS  
+- **Animations:** Framer Motion  
+- **Routing:** React Router
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🚀 Getting Started
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/olaiyanu/optivest-finance.git
+cd optivest-finance
